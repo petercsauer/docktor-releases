@@ -343,5 +343,23 @@
                        type="application/octet-stream"
                        sparkle:edSignature="S2P94dJ3Ys4t/gUADjf0gkPuI6S/jW6a6odjJGXuPzdh5Fn9dOXAwJx+ikbpbSrHmzW6g2unFD6uFc/q4ut7CQ==" length="52117454" />
         </item>
+<item>
+            <title>docktor 0.16.4</title>
+            <pubDate>Wed, 09 Dec 2026 03:47:38 +0000</pubDate>
+            <sparkle:version>1029</sparkle:version>
+            <sparkle:shortVersionString>0.16.4</sparkle:shortVersionString>
+            <sparkle:releaseNotesLink xml:lang="en">https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/0.16.4.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es">https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/0.16.4.es.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr">https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/0.16.4.fr.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="de">https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/0.16.4.de.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/0.16.4.ja.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt-BR">https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/0.16.4.pt-BR.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ko">https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/0.16.4.ko.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/0.16.4.zh-Hans.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hant">https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/0.16.4.zh-Hant.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/petercsauer/docktor-releases/releases/download/v0.16.4/docktor-0.16.4.dmg"
+                       type="application/octet-stream"
+                       sparkle:edSignature="pT4b+Sba6pPV3zjBzsNqAWMP79jcpfZsESaiYYDseR0yzRmEZBo7/hUJ+a1NQ3byHPgO04FYyA3jgXOO7/VWCQ==" length="52344977" />
+        </item>
 </channel>
 </rss>
